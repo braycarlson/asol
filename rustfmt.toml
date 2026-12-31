@@ -1,0 +1,5 @@
+edition = "2024"
+imports_layout = "HorizontalVertical"
+max_width = 100
+short_array_element_width_threshold = 0
+use_small_heuristics = "Max"
